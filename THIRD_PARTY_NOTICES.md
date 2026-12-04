@@ -10,6 +10,6 @@ licenses; the full texts ship next to them (`src/libraries/` in the repo, `dist/
 | Write.scad by HarlanDMii, unmodified | CC BY-SA | https://github.com/rohieb/Write.scad | `WRITE-SCAD-NOTICE.txt` |
 | `src/vendor/write-fonts-meta.ts`: Write.scad's font names and character sets | CC BY-SA | as above | `WRITE-SCAD-NOTICE.txt` |
 
-Not bundled, installed as a dependency: `@forgent3d/cad-build` (the B-rep engine, with OpenSCAD compiled to
+Not bundled, installed as a dependency: `@forgent3d/cad-build` (the B-rep engine, FSL-1.1-MIT, with OpenSCAD compiled to
 WebAssembly from https://github.com/forgent3d/openscad under GPL-2.0-or-later, and OCCT under LGPL-2.1 with the
 OCCT exception). Its notices ship inside that package.

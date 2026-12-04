@@ -23,8 +23,8 @@ CAM and machine shops can't measure or edit properly. This tool gives you a cyli
    that made it.
 3. **An OCCT-based engine builds the model as exact B-rep** and writes the STEP. The engine comes from the
    [`@forgent3d/cad-build`](https://www.npmjs.com/package/@forgent3d/cad-build) npm package (WebAssembly, runs
-   locally, nothing is uploaded). It's MIT-licensed, but its source repository isn't public; see
-   [What's open](#whats-open).
+   locally, nothing is uploaded). It's licensed under FSL-1.1-MIT, free for any use except a competing commercial
+   product, and its source repository isn't public; see [What's open](#whats-open).
 
 ## What comes out exact, and what doesn't
 
@@ -101,7 +101,7 @@ renders slowly at fine facets.
 | The converter (this repo) | AGPL-3.0, or a commercial license | here |
 | The OpenSCAD fork | GPL-2.0-or-later | [forgent3d/openscad](https://github.com/forgent3d/openscad), branch `forgent3d` |
 | Bundled libraries: BOSL2, MCAD, Write.scad | BSD-2-Clause, LGPL-2.1, CC BY-SA | `src/libraries/`, with their license files |
-| The B-rep engine | MIT; its source repository isn't public | [`@forgent3d/cad-build`](https://www.npmjs.com/package/@forgent3d/cad-build) on npm (OCCT inside is LGPL-2.1, see its notices) |
+| The B-rep engine | FSL-1.1-MIT (any use except a competing commercial product); source repository not public | [`@forgent3d/cad-build`](https://www.npmjs.com/package/@forgent3d/cad-build) (OCCT under LGPL-2.1, see its notices) |
 
 ## License
 
